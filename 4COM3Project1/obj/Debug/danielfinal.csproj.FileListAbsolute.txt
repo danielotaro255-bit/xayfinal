@@ -1,0 +1,16 @@
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\danielfinal.csproj.AssemblyReference.cache
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Brand.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Category.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Home.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Login.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.MainForm.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Product.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Profile.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\_4COM3Project1.Properties.Resources.resources
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\danielfinal.csproj.GenerateResource.cache
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\danielfinal.csproj.CoreCompileInputs.cache
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\bin\Debug\4COM3Project1.exe.config
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\bin\Debug\4COM3Project1.exe
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\bin\Debug\4COM3Project1.pdb
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\4COM3Project1.exe
+D:\project\4COM3Project1 (1)\4COM3Project1\4COM3Project1\obj\Debug\4COM3Project1.pdb
